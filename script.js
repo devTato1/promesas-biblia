@@ -1,5 +1,10 @@
 ﻿const promises = [
     {
+        verse: "Mira que te mando que te esfuerces y seas valiente, {{name}}; no temas ni desmayes, porque Jehová tu Dios estará contigo en dondequiera que vayas.",
+        ref: "Josué 1:9",
+        context: "Es un recordatorio de que no necesitas ser fuerte por tu cuenta; la presencia de Dios te acompaña y te sostiene en cada paso y decisión que tomes."
+    },
+     {
         verse: "No temas, {{name}}, porque yo te redimi; te puse nombre, mia eres tu.",
         ref: "Isaias 43:1",
         context: "Dios te recuerda que eres Su creacion mas preciada y que siempre cuida de ti."
