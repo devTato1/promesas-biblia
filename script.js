@@ -183,7 +183,7 @@ function revealContent() {
     loginScreen.style.opacity = '0';
     setTimeout(() => {
         loginScreen.classList.add('hidden');
-        mainContent.style.display = 'block';
+        mainContent.style.display = 'flex';
         setTimeout(() => mainContent.classList.add('fade-in'), 100);
     }, 800);
 }
