@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un Mensaje Especial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital@0;1&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Pantalla de inicio -->
+    <div id="login-screen">
+        <div class="login-card">
+            <p class="login-tag">✦ Un regalo para ti ✦</p>
+            <h1 class="login-title">Un Mensaje para Ti</h1>
+            <p class="login-sub">Escribe tu nombre y descubre algo especial</p>
+            <div class="input-group">
+                <input type="text" id="userName" placeholder="Tu nombre...">
+                <button onclick="revealContent()">Abrir Mensaje</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pantalla principal con slider -->
+    <div id="main-content">
+        <h1 class="main-title">Promesas Eternas</h1>
+        <p class="main-subtitle">Para alguien muy especial...</p>
+
+        <div class="slider-wrapper">
+            <button class="slider-btn prev" id="prevBtn" aria-label="Anterior">&#8249;</button>
+            <div class="slider-viewport">
+                <div class="slider-track" id="cards-container"></div>
+            </div>
+            <button class="slider-btn next" id="nextBtn" aria-label="Siguiente">&#8250;</button>
+        </div>
+
+        <div class="dots-container" id="dotsContainer"></div>
+
+        <div class="back-btn-wrap">
+            <button onclick="location.reload()">Regresar</button>
+        </div>
+    </div>
+
+    <!-- Modal popup -->
+    <div id="verse-modal" class="modal-overlay hidden" role="dialog" aria-modal="true">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">&#10005;</button>
+            <p class="modal-ref" id="modalRef"></p>
+            <div class="modal-verse" id="modalVerse"></div>
+            <p class="modal-context" id="modalContext"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
